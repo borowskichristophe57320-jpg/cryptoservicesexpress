@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Crypto Services Express</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{background:#0b0b0b;color:#fff;font-family:Arial;margin:0}
+header{background:#111827;padding:40px;text-align:center}
+section{padding:30px}
+h2,h3{color:#38bdf8;cursor:pointer}
+.service{margin-bottom:18px}
+.pack h3{color:#facc15}
+.content{display:none;margin-left:20px}
+.actions{margin-top:10px}
+.btn{display:inline-block;margin:6px;padding:10px 16px;border-radius:5px;font-weight:bold;text-decoration:none}
+.whatsapp{background:#25D366;color:#000}
+.telegram{background:#38bdf8;color:#000}
+.email{background:#22c55e;color:#000}
+.facebook{background:#1877F2;color:#fff}
+footer{text-align:center;padding:20px;background:#020617}
+</style>
+
+<script>
+function toggle(id){
+  const el = document.getElementById(id);
+  el.style.display = el.style.display === "none" ? "block" : "none";
+}
+</script>
+</head>
+<body>
+
+<header>
+  <h1>Crypto Services Express</h1>
+  <p>Services Crypto & Web3 clés en main</p>
+</header>
+
+<section>
+<h2>Nos services</h2>
+
+<div class="service">
+<h3 onclick="toggle('s1')">▶ Site crypto & landing page Web3</h3>
+<div id="s1" class="content">
+<p>Création d’un site ou landing page professionnelle adaptée aux projets crypto.</p>
+<div class="actions">
+<a class="btn whatsapp" href="https://wa.me/33684591497">WhatsApp</a>
+<a class="btn telegram" href="https://t.me/Webfreelancer2">Telegram</a>
+<a class="btn email" href="mailto:contact@cryptoservicesexpress.com">Email</a>
+<a class="btn facebook" href="https://www.facebook.com/share/1AYBhaMMJq/">Facebook</a>
+</div>
+</div>
+</div>
+
+<div class="service pack">
+<h3 onclick="toggle('pack')">🔥 Pack Démarrage Rapide</h3>
+<div id="pack" class="content">
+<p>
+✔ Landing page clé en main<br>
+✔ Paiements crypto configurés<br>
+✔ Automatisation des contacts<br>
+✔ Mise en ligne + support
+</p>
+<div class="actions">
+<a class="btn whatsapp" href="https://wa.me/33684591497">WhatsApp</a>
+<a class="btn telegram" href="https://t.me/Webfreelancer2">Telegram</a>
+<a class="btn email" href="mailto:contact@cryptoservicesexpress.com">Email</a>
+<a class="btn facebook" href="https://www.facebook.com/share/1AYBhaMMJq/">Facebook</a>
+</div>
+</div>
+</div>
+
+</section>
+
+<footer>© 2026 Crypto Services Express</footer>
+
+</body>
+</html>
